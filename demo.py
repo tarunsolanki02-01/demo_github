@@ -35,4 +35,9 @@ f1 = f1_score(y_test, y_pred, average='macro')
 
 #Print the F1 score
 print ('F1 score: ', f1)
+# Calculate confusion matrix
+cm = confusion_matrix(y_test, y_pred)
 
+# Print the full confusion matrix
+print('\nConfusion Matrix:')
+print(cm)
