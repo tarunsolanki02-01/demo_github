@@ -17,5 +17,6 @@ jobs:
       
       - name: Run the script
         run: |
+          pip install -r requirement.txt
           pip list
           python demo.py
