@@ -17,5 +17,5 @@ jobs:
       
       - name: Run the script
         run: |
-          
+          pip list
           python demo.py
