@@ -23,7 +23,7 @@ jobs:
 
       - name: Run the script
         run: |
-          python ml_example.py
+          python demo.py
 
 
   deploy:    # this job runs completely on own runner 
@@ -46,7 +46,7 @@ jobs:
       
       - name: Run the script
         run: |
-          python ml_example_2.py    
+          python ml_example2.py    
 
 
       - name: deploy
